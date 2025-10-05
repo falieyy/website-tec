@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>การนำอาชีพมาแก้ปัญหาในอาชีพ</title>
+  <link rel="stylesheet" href="css/style1.css">
+</head>
+<body bgcolor="#b3e5fc"><img src="หัวเว็บ.gif" width="100%" height="90%">
+<center>
+<font color="#9c27b0"> <marquee direction="left"><font size="7">
+ยินดีต้อนรับเข้าสู่เว็บไซต์ การนำเทคโนโลยีมาแก้ปัญหาในอาชีพ</marquee></font></center> 
+
+<body bgcolor="white"></font></center><HR border="2" border color="white">
+
+<center><a href="หน้าเว็บ.html"><img src="หน้าแรก.jpg"width="8%" height="7%"></a>
+
+<a href="เว็บ.html"><img src="หน้าหลัก.jpg"width="8%" height="7%"></a>
+
+<a href="บทคัดย่อ.html"><img src="บทคัดย่อ.jpg"width="8%" height="7%"></a>
+
+<a href="กิตติกรรมประกาศ.html"><img src="กิตติกรรมประกาศ.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 1.html"><img src="บทที่1.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 2.html"><img src="บทที่2.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 3.html"><img src="บทที่3.jpg"width="8%" height="7%"></a>
+ 
+<a href="บทที่ 4.html"><img src="บทที่4.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 5.html"><img src="บทที่5.jpg"width="8%" height="7%"></a>
+
+<a href="บรรณานุกรม.html"><img src="บรรณานุกรม.jpg"width="8%" height="7%"></a>
+
+<a href="ประวัติส่วนตัว.html"><img src="ประวัติ.jpg"width="8%" height="7%"></a></center>
+
+<hr border="2"border colour="#ffca28"><center><font size="6"><b>ประวัติผู้จัดทำ</b></center></font>
+<br>
+<center><img src="รูปประวัติ.jpg"width="50%" height="40%"</center>
+
+<center>
+<br><font size="5"><font color="black">นาย ธนวิทย์ ฝูงหอม 
+<br><font size="5"><font color="black">ชั้นมัธยมศึกษาปีที่ 3/11 เลขที่ 9
+<br><font size="5"><font color="black">เกิด 12 มีนาคม 2550 อายุ 15 ปี
+</center>
+
+<br><font size="5"><font color="brue">IG:_faxrrtnw
+<br><font size="5"><font color="brue">Facebook:Thanawit Funghom
+
+
+<br>
+<br>
+<br>
+<br>
+</body>
+
+</html>

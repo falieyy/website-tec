@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>การนำอาชีพมาแก้ปัญหาในอาชีพ</title>
+  <link rel="stylesheet" href="css/style1.css">
+  
+  <!-- กำหนดให้หน้าเว็บเปลี่ยนไปหน้าใหม่หลังจาก 10 วินาที -->
+  <meta http-equiv="refresh" content="10;url=เว็บ.html">
+</head>
+<body bgcolor="#b3e5fc">
+  <div class="container">
+     <!-- หัวเว็บ -->
+    <div class="cover">
+      <center><img src="รูป/ปก.gif" width="95%" height="70%" alt=""></center>
+    </div>
+
+    <!-- แสดงข้อความระหว่างการรอ -->
+    <br>
+    <div class="timeC">
+      <font size="5">
+        <center>กรุณารอ <b id="OutputText">10</b> วินาที หรือ คลิก <a href="เว็บ.html" style="color: red;">ที่นี่</a></center>
+      </font>
+    </div>
+
+    <!-- นับถอยหลัง -->
+    <script>
+      var countdown = 10;
+      var countdownElement = document.getElementById('OutputText');
+      
+      function updateCountdown() {
+        countdownElement.innerHTML = countdown;
+        countdown--;
+        if (countdown < 0) {
+          return;
+        }
+        setTimeout(updateCountdown, 1000);
+      }
+
+      updateCountdown();
+    </script>
+  </div>
+</body>
+</html>

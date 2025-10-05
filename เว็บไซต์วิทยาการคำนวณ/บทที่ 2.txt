@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>การนำอาชีพมาแก้ปัญหาในอาชีพ</title>
+  <link rel="stylesheet" href="css/style1.css">
+</head>
+<body bgcolor="#b3e5fc"><img src="หัวเว็บ.gif" width="100%" height="90%">
+<center>
+<font color="#9c27b0"> <marquee direction="left"><font size="7">
+ยินดีต้อนรับเข้าสู่เว็บไซต์ การนำเทคโนโลยีมาแก้ปัญหาในอาชีพ</marquee></font></center> 
+
+<body bgcolor="white"></font></center><HR border="2" border color="white">
+
+<center><a href="หน้าเว็บ.html"><img src="หน้าแรก.jpg"width="8%" height="7%"></a>
+
+<a href="เว็บ.html"><img src="หน้าหลัก.jpg"width="8%" height="7%"></a>
+
+<a href="บทคัดย่อ.html"><img src="บทคัดย่อ.jpg"width="8%" height="7%"></a>
+
+<a href="กิตติกรรมประกาศ.html"><img src="กิตติกรรมประกาศ.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 1.html"><img src="บทที่1.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 2.html"><img src="บทที่2.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 3.html"><img src="บทที่3.jpg"width="8%" height="7%"></a>
+ 
+<a href="บทที่ 4.html"><img src="บทที่4.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 5.html"><img src="บทที่5.jpg"width="8%" height="7%"></a>
+
+<a href="บรรณานุกรม.html"><img src="บรรณานุกรม.jpg"width="8%" height="7%"></a>
+
+<a href="ประวัติส่วนตัว.html"><img src="ประวัติ.jpg"width="8%" height="7%"></a></center>
+
+<hr border="2"border colour="#ffca28"><center><font size="6"><b>บทที่ 2</b></center></font>
+
+<br><center><font size="5"><font color="black"><b>เอกสารที่เกี่ยวข้อง</b></center></font>
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">ในการจัดทำโครงงานคอมพิวเตอร์ เรื่องการนำเทคโนโลยีมาแก้ปัญหาในอาชีพ นี้ ผู้จัดทำได้ศึกษาเอกสารและจากเว็บไซต์ต่างๆ ที่เกี่ยวข้องดังต่อไปนี้
+<br><br>
+<br><font size="5"><font color="black"></b>2.1 การนำเทคโนโลยีมาแก้ปัญหาในชีวิตประจำวัน</b>
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">ปัจจุบันเทคโนโลยีมีส่วนเข้ามาช่วยในการแก้ปัญหา และสนองความต้องการของมนุษย์ อย่างเช่น   
+<br>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"><b> 2.1.1 บริการส่งอาหาร (food delivery)</b> ร้านค้าอำนวยความสะดวกให้แก่ลูกค้าที่ไม่ต้องเสียเวลาไปต่อคิวและขับรถไปในพื้นที่จราจรติดขัด โดยการให้ลูกค้าสั่งอาหารผ่านแอพพลิเคชันdelivery ต่างๆ ก็จะมีพนักงานนำอาหารถึงบ้าน
+<br>
+<br><center><img src="รูป1.jpg" width="40%" height="30%"></center>
+<br><center><font size="3"><font color="black"><b>รูปที่ 1 delivery</b></center></font>
+<br>
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"><b> 2.1.2 การขนส่งสินค้า</b> การพัฒนาเทคโนโลยีที่นำมาช่วยเพิ่มประสิทธิภาพในธุรกิจการขนส่งให้ดีขึ้น เรียกว่า GPS tracking หรือการระบุตำแหน่งของวัตถุผ่านระบบระบุตำแหน่งบนพื้นโลก (Global Positioning System : GPS) เมื่อเราต้องการสิ่งของที่หาซื้อแถวบ้านไม่ได้ เราก็ต้องสั่งสินค้านั้น ผ่านแอพพลิเคชันต่างๆ แล้วก็จะมีพนักงานขนส่ง ส่งของถึงบ้านเช่นเดียวกับบริการส่งอาหาร
+<br>
+<br><center><img src="รูป2.jpg" width="40%" height="30%"></center>
+<br><center><font size="3"><font color="black"><b>รูปที่ 2 การบริการขนส่งสินค้า</b></center></font>
+<br>
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"><b> 2.1.3 การผลิตไฟฟ้า</b> ปัจจุบันมีการนำแผงโซลาร์เซลล์มาใช้งานในหลากหลายรูปแบบขึ้นอยู่กับขนาด เช่น แผงโซลาร์เซลล์ขนาดเล็กบนเครื่องคิดเลขหรือเสาไฟริมถนน ไปจนถึงแผงโซลาร์เซลล์ที่ติดตั้งบนหลังคาบ้านหรือกระทั่งเป็นแหล่งพลังงานสำหรับใช้ในยานอวกาศ การนำแผงโซลาร์เซลล์มาเชื่อมต่อกันจำนวนมากในลักษณะของโซลาร์ฟาร์มไม่ว่าจะเป็นบนพื้นดิน บนหลังคา หรือบนผิวน้ำ สามารถนำมาผลิตกระแสไฟฟ้าเพื่อใช้ในระดับอุตสาหกรรมได้ด้วย
+<br>
+<br><center><img src="รูป3.jpg" width="40%" height="30%"></center>
+<br><center><font size="3"><font color="black"><b>รูปที่ 3 การผลิตการแสไฟฟ้า</b></center></font>
+<br><br>
+
+<br><font size="5"><font color="black"><b>2.2 การเขียนเว็บไซต์ด้วยภาษา html</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"> เนื่องจากการเขียนเว็บด้วยภาษา html เป็นส่วนหนึ่งในรายวิชาวิทยาการคำนวณ ของชั้นมัธยมศึกษาปีที่3 เราจึงศึกษาวิธีเขียน โครงสร้างของเว็บที่เราจะเขียนขึ้น เพื่อให้ผู้เข้าชมได้รับข้อมูลเกี่ยวกับเรื่องที่เราสนใจจัดทำเว็บไซต์ และการเขียนเว็บด้วยภาษา html ยังง่ายอีกด้วย ซึ่งมีคุณสมบัติที่สามารถเชื่อมโยงข้อมูลต่างๆ ไปยัง หน้าเว็บอื่นๆ ตามต้องการได้ ทําให้ การเชื่อมโยงข้อมูลในหน้าเว็บต่างๆในอินเทอร์เน็ตเป็นไปอย่าง สะดวก และรวดเร็ว
+<br>
+<br>
+<br>
+<br>
+</body>
+
+</html>

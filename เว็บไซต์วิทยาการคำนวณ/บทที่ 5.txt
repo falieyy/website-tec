@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>การนำอาชีพมาแก้ปัญหาในอาชีพ</title>
+  <link rel="stylesheet" href="css/style1.css">
+</head>
+<body bgcolor="#b3e5fc"><img src="หัวเว็บ.gif" width="100%" height="90%">
+<center>
+<font color="#9c27b0"> <marquee direction="left"><font size="7">
+ยินดีต้อนรับเข้าสู่เว็บไซต์ การนำเทคโนโลยีมาแก้ปัญหาในอาชีพ</marquee></font></center> 
+
+<body bgcolor="white"></font></center><HR border="2" border color="white">
+
+<center><a href="หน้าเว็บ.html"><img src="หน้าแรก.jpg"width="8%" height="7%"></a>
+
+<a href="เว็บ.html"><img src="หน้าหลัก.jpg"width="8%" height="7%"></a>
+
+<a href="บทคัดย่อ.html"><img src="บทคัดย่อ.jpg"width="8%" height="7%"></a>
+
+<a href="กิตติกรรมประกาศ.html"><img src="กิตติกรรมประกาศ.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 1.html"><img src="บทที่1.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 2.html"><img src="บทที่2.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 3.html"><img src="บทที่3.jpg"width="8%" height="7%"></a>
+ 
+<a href="บทที่ 4.html"><img src="บทที่4.jpg"width="8%" height="7%"></a>
+
+<a href="บทที่ 5.html"><img src="บทที่5.jpg"width="8%" height="7%"></a>
+
+<a href="บรรณานุกรม.html"><img src="บรรณานุกรม.jpg"width="8%" height="7%"></a>
+
+<a href="ประวัติผู้จัดทำ.html"><img src="ประวัติ.jpg"width="8%" height="7%"></a></center>
+
+<hr border="2"border colour="#ffca28"><center><font size="6"><b>บทที่ 5</b></center></font>
+
+<br><center><font size="5"><font color="black"><b>สรุปผลการดำเนินงาน</b></center></font>
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">การจัดทำโครงงานคอมพิวเตอร์ เรื่องการนำเทคโนโลยีมาแก้ปัญหาในอาชีพ เพื่อศึกษาการจัดทำเว็บไซต์ สามารถสรุปผลการดำเนินงานโครงงานได้ดังนี้ 
+<br>
+<br><font size="5"><font color="black"><b>การดำเนินงานจัดทำโครงงาน</b>
+<br>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"><b>5.1 วัตถุประสงค์ของโครงการ</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">1.เพื่อสร้างเว็บไซต์โครงงานคอมพิวเตอร์ที่มีชื่อว่า การนำเทคโนโลยีมาแก้ปัญหาในอาชีพ
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">2.เพื่อศึกษาภาษา html
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">3.เพื่อเผยแพร่เว็บไซต์โครงงานคอมพิวเตอร์ให้แก่ผู้ที่ต้องการศึกษา
+
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black"><b>5.2 วัสดุ อุปกรณ์ เครื่องมือหรือโปรแกรมที่ใช้ในการพัฒนาโครงงาน</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">1.คอมพิวเตอร์
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">2.ซอฟต์แวร์
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">- โปรแกรม Notepad
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">- โปรแกรม Google
+<br>
+<br><font size="5"><font color="black"><b>สรุปผลการดำเนินงานโครงงาน</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">การดำเนินงานโครงงานนี้บรรลุวัตถุประสงค์ที่ได้กำหนดไว้ คือ เพื่อเป็นสื่อให้ความรู้แก่ผู้ที่สนใจเกี่ยวกับการนำเทคโนโลยีมาแก้ปัญหาในอาชีพ เพื่อศึกษาการจัดทำเว็บไซต์ เป็นสื่อวีดีทัศน์นาเสนอผ่านระบบเครือข่ายอินเทอร์เน็ต ที่มีทั้งภาพและเนื้อหาเพื่อสร้างความสนใจช่วยพัฒนาให้ความรู้ของผู้ชม มีความเข้าใจ เห็นความสำคัญของการจัดทำเว็บไซต์จึงเป็นสื่อที่มีประโยชน์เป็นการนำซอฟต์แวร์มาพัฒนาประยุกต์ใช้ได้อย่างมีประสิทธิภาพและเกิดประโยชน์ 
+<br>
+<br><font size="5"><font color="black"><b>ประโยชน์ที่ได้รับจากการทำโครงงาน</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">จากการดำเนินงานโครงงานคอมพิวเตอร์เรื่อง เรื่องการนำเทคโนโลยีมาแก้ปัญหาในอาชีพ เพื่อศึกษาการจัดทำเว็บไซต์ ทำให้ได้รับประโยชน์ คือ ได้ทราบถึงขั้นตอนในการพัฒนาเว็บไซต์ ด้วยโปรแกรม Notepad ที่จะสามารถนำไปประยุกต์ใช้กับการทำงาน การศึกษา และอื่นๆ ต่อไปได้ รวมไปถึงยังได้รับทักษะในการสร้างเว็บไซต์ในการทำงาน 
+<br>
+<br><font size="5"><font color="black"><b>ข้อเสนอแนะ</b>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">1.ควรมีการเพิ่มเนื้อหาที่มีความหลากหลายมากกว่านี้
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">2.เนื่องจากปัจจุบันข้อมูลยังมีไม่มากพอในอนาคตอาจมีการเพิ่มเติมในส่วนอื่น
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font size="5"><font color="black">3.อาจจะหาความรู้เรื่องอุปกรณ์คอมพิวเตอร์อื่นๆที่นอกเหนือจากกลุ่มของข้าพเจ้า
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+</body>
+
+</html>
